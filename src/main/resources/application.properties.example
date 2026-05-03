@@ -1,0 +1,29 @@
+spring.application.name=semantic-gate
+
+# Virtual Threads (Java 21+)
+spring.threads.virtual.enabled=true
+
+# DataSource
+spring.datasource.url=jdbc:postgresql://localhost:5432/semantic_gate
+spring.datasource.username=postgres
+spring.datasource.password=postgres
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA
+spring.jpa.hibernate.ddl-auto=validate
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+# Flyway
+spring.flyway.enabled=true
+spring.flyway.locations=classpath:db/migration
+
+# Redis
+spring.data.redis.host=localhost
+spring.data.redis.port=6379
+
+# WebClient max in-memory response size (10 MB)
+semantic.gate.webclient.max-memory-size=10485760
+
+# Upstream API key (OpenAI / Google Gemini)
+app.openai.api-key=YOUR_API_KEY_HERE
